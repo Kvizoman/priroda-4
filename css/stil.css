@@ -243,3 +243,10 @@ svg.brijeg .natpis { font-weight: 800; font-size: 30px; paint-order: stroke; str
   .tron .stup { transform: none; }
   .tron .vrh-tekst { opacity: 1; }
 }
+
+/* Projektor: slike u opcijama ne smiju prekriti donju traku s gumbom */
+.ekran-pitanja .opcije.slikovne { gap: 1.2vh 14px; }
+.ekran-pitanja .opcija.sa-slikom { min-height: 0; padding: 6px 6px 4px; }
+.ekran-pitanja .opcija.sa-slikom img { aspect-ratio: auto; height: 19vh; }
+.ekran-pitanja .opcija.sa-slikom .ime { font-size: clamp(1rem, 3vh, 1.6rem); line-height: 1.1; }
+.ekran-pitanja .dno { position: relative; z-index: 3; }
